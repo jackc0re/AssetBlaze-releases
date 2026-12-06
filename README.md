@@ -119,4 +119,5 @@ Grab the newest version from the **[Releases page](https://github.com/jackc0re/A
 Found a bug or have an idea? [Open an issue](https://github.com/jackc0re/AssetBlaze-releases/issues).
 This repository only hosts the downloads; the app itself is developed privately.
 
-<p align="center"><sub>Made with 🔥 in Rust · Third-party licences are included in every download, in the <code>licenses</code> folder.</sub></p>
+<p align="center"><sub>Made with 🔥 in Rust · Third-party licences are included in every download, in the <code>licenses</code> folder.<br>
+Video support uses <a href="https://ffmpeg.org">FFmpeg</a> (LGPL 2.1); its exact source is attached to every release.</sub></p>
