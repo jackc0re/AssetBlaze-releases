@@ -69,7 +69,7 @@ swatch files.
   <img src="images/3d.png" alt="The 3D viewer showing a model with materials" width="100%">
 </p>
 
-glTF/GLB, OBJ, FBX, STL, 3MF and DWG drawings (3D and flat) get real thumbnails. Press <kbd>Enter</kbd> on a model to open it in the
+glTF/GLB, OBJ, FBX, STL, 3MF, PLY, 3DS, DAE (COLLADA), MagicaVoxel VOX, VRM avatars, and DWG and DXF drawings (3D and flat) get real thumbnails. Press <kbd>Enter</kbd> on a model to open it in the
 built-in 3D viewer, with PBR materials (colour, normal, roughness and metal maps).
 
 ## 🧰 And the everyday stuff
